@@ -96,10 +96,11 @@
 
 ###### Adopt support for:
 
-|         |        |                     |
-| ------- | ------ | ------------------- |
-| ipython | 9.18.0 | support by Apr 2027 |
-| pandas  | 3.1.0  | support by Apr 2027 |
+|         |           |                     |
+| ------- | --------- | ------------------- |
+| ipython | 9.18.0    | support by Apr 2027 |
+| pandas  | 3.1.0     | support by Apr 2027 |
+| xarray  | 2026.12.0 | support by Jun 2027 |
 
 ###### Can drop support for:
 
@@ -183,8 +184,9 @@
 
 ###### Can drop support for:
 
-|         |        |                   |
-| ------- | ------ | ----------------- |
-| ipython | 9.18.0 | released Oct 2026 |
-| pandas  | 3.1.0  | released Oct 2026 |
-| python  | 3.14   | released Oct 2025 |
+|         |           |                   |
+| ------- | --------- | ----------------- |
+| ipython | 9.18.0    | released Oct 2026 |
+| pandas  | 3.1.0     | released Oct 2026 |
+| python  | 3.14      | released Oct 2025 |
+| xarray  | 2026.12.0 | released Dec 2026 |
