@@ -38,3 +38,9 @@ SciPy 2019 was the 18th annual Scientific Computing with Python conference. Foll
  - [Introduction to Numerical Computing with NumPy](https://www.youtube.com/watch?v=ZB7BZMhfPgk)
  
  - [Introduction to Data Processing with Pandas](https://www.youtube.com/watch?v=5rNu16O3YNE)
+
+<br>
+
+### Finding Heliophysics Software
+
+Use the [Heliophysics Software Search Interface (HSSI)](https://hssi.hsdcloud.org/) to find software for heliophysics research, including Python packages.
