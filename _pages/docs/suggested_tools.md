@@ -18,6 +18,11 @@ We created a centralized search tool for finding documentation across all PyHC p
 
 <br>
 
+### [Heliophysics Software Search Interface (HSSI)](https://hssi.hsdcloud.org/)
+Search for heliophysics software, including Python packages, and find source code, documentation, and citation information.
+
+<br>
+
 ### [The PyHC Repo Template](https://github.com/heliophysicsPy/pyhc-repo-template/tree/main)
 We created a GitHub repository template to give new package creators a starting point that already meets PyHC's standards. Try [making a new package with it](https://github.com/heliophysicsPy/pyhc-repo-template/tree/main).
 
