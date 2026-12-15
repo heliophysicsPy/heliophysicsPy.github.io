@@ -57,3 +57,18 @@
   Status: Final
   Title: PyHC Package Tiering
   Type: Process
+- Author: Jonathan T. Niehof <jtniehof@gmail.com> <https://orcid.org/0000-0001-6286-5809>
+  Content-Type: text/markdown; charset="UTF-8"; variant="CommonMark"
+  Created: 20-Oct-2025
+  DOI: 10.5281/zenodo.23965196
+  Discussions-To: https://github.com/heliophysicsPy/standards/pull/44
+  Filename: phep-0006.md
+  PHEP: 6
+  Post-History: 04-Jun-2025, 18-Oct-2025, 20-Oct-2025, 19-Dec-2025, 24-Apr-2026, 07-Oct-2026,
+    04-Nov-2026, 15-Dec-2026
+  Requires: 4
+  Resolution: https://zenodo.org/records/23166381, https://github.com/heliophysicsPy/standards/pull/44
+  Revision: 1
+  Status: Final
+  Title: Community and Licensing Standards
+  Type: Standards Track
