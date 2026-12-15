@@ -171,6 +171,19 @@
   python3: ["https://img.shields.io/badge/Good-brightgreen.svg", "Good"]
   license: ["https://img.shields.io/badge/Good-brightgreen.svg", "Good"]
 
+- name: "EL-PASO"
+  description: "A framework for downloading, processing and standardizing satellite particle observations (e.g. Van Allen Probes, Arase, POES, GOES) for radiation-belt modeling."
+  docs: "https://el-paso.readthedocs.io/en/latest/"
+  code: "https://github.com/GFZ/EL_PASO"
+  contact: "Bernhard Haas"
+  keywords: ["magnetosphere", "geospace", "data_access", "data_retrieval", "data_analysis", "cdf", "netcdf", "hdf5", "ascii", "cdaweb", "general", "arase", "dmsp", "goes", "poes", "themis", "van_allen_probes"]
+  community: ["https://img.shields.io/badge/Good-brightgreen.svg", "Good"]
+  documentation: ["https://img.shields.io/badge/Good-brightgreen.svg", "Good"]
+  testing: ["https://img.shields.io/badge/Good-brightgreen.svg", "Good"]
+  software_maturity: ["https://img.shields.io/badge/Partially%20met-orange.svg", "Partially met"]
+  python3: ["https://img.shields.io/badge/Good-brightgreen.svg", "Good"]
+  license: ["https://img.shields.io/badge/Good-brightgreen.svg", "Good"]
+
 - name: "EUVpy"
   url: "https://github.com/DanBrandt/EUVpy/tree/main"
   description: "A Python package containing several models for solar EUV irradiance."
