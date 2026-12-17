@@ -376,6 +376,19 @@
   python3: ["https://img.shields.io/badge/Good-brightgreen.svg", "Good"]
   license: ["https://img.shields.io/badge/Good-brightgreen.svg", "Good"]
 
+- name: "maser-data"
+  description: "maser4py offers modules to handle data from several space and ground radio observatory and maser-data is the submodule dedicated to handling radio data parsing."
+  docs: "https://maser.pages.obspm.fr/maser4py/"
+  code: "https://gitlab.obspm.fr/maser/maser-data"
+  contact: "Baptiste Cecconi: contact.maser@obspm.fr"
+  keywords: ["data_access","local", "binary", "cdf", "fits", "general", "heliosphere", "magnetosphere", "planetary", "plasma_physics", "solar", "spectra", "time", "power_spectra", "psp", "solo", "stereo", "wind"]
+  community: ["https://img.shields.io/badge/Good-brightgreen.svg", "Good"]
+  documentation: ["https://img.shields.io/badge/Partially%20met-orange.svg", "Partially met"]
+  testing: ["https://img.shields.io/badge/Good-brightgreen.svg", "Good"]
+  software_maturity: ["https://img.shields.io/badge/Partially%20met-orange.svg", "Partially met"]
+  python3: ["https://img.shields.io/badge/Good-brightgreen.svg", "Good"]
+  license: ["https://img.shields.io/badge/Good-brightgreen.svg", "Good"]
+
 - name: "MCALF"
   description: "Accurately constraining velocity information from spectral imaging observations using machine learning techniques."
   docs: "https://mcalf.macbride.me"
